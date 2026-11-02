@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Thu Jul 11 16:36:51 WEST 2024
+mockito-core-3.3.3-sources.jar>central=
+mockito-core-3.3.3.jar>central=
+mockito-core-3.3.3.pom>central=

@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Jun 26 19:18:14 WEST 2024
+javafx-base-22.0.1-sources.jar>central=
+javafx-base-22.0.1-win.jar>central=
+javafx-base-22.0.1.jar>central=
+javafx-base-22.0.1.pom>central=

@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Jun 26 18:20:51 WEST 2024
+spring-jdbc-6.1.4-sources.jar>central=
+spring-jdbc-6.1.4.jar>central=
+spring-jdbc-6.1.4.pom>central=

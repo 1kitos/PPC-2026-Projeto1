@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Jun 10 21:31:56 WEST 2026
+spring-core-7.0.7-sources.jar>central=
+spring-core-7.0.7.jar>central=
+spring-core-7.0.7.pom>central=

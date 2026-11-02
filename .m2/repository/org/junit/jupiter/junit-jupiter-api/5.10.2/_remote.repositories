@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Jun 26 18:06:30 WEST 2024
+junit-jupiter-api-5.10.2-sources.jar>central=
+junit-jupiter-api-5.10.2.jar>central=
+junit-jupiter-api-5.10.2.pom>central=

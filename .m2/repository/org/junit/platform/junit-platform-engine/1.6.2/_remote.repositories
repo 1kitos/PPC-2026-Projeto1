@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Thu Jul 11 16:36:51 WEST 2024
+junit-platform-engine-1.6.2-sources.jar>central=
+junit-platform-engine-1.6.2.jar>central=
+junit-platform-engine-1.6.2.pom>central=

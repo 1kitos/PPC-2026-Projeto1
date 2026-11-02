@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Thu Jul 11 16:52:11 WEST 2024
+spring-web-6.1.10-sources.jar>central=
+spring-web-6.1.10.jar>central=
+spring-web-6.1.10.pom>central=

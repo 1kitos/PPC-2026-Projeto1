@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Jun 10 21:31:54 WEST 2026
+asm-9.7.1-sources.jar>central=
+asm-9.7.1.jar>central=
+asm-9.7.1.pom>central=

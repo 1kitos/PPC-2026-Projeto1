@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Thu Jul 11 16:52:09 WEST 2024
+spring-boot-starter-logging-3.3.1-sources.jar>central=
+spring-boot-starter-logging-3.3.1.jar>central=
+spring-boot-starter-logging-3.3.1.pom>central=
