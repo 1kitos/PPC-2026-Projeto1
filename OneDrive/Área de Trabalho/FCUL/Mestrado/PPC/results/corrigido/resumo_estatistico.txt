@@ -1,0 +1,43 @@
+==============================================================================
+RELATÓRIO DE AUDITORIA E RESULTADOS ESTATÍSTICOS (BENCHMARKS JMH JAVA 21)
+==============================================================================
+
+1. AUDITORIA E INTEGRIDADE DOS DADOS
+Ficheiros JSON carregados (5): ['jmh-result-cpu-250.json', 'jmh-result-cpu-resto50.json', 'jmh-result-cpu.json', 'results-final.json', 'results-parte2.json']
+[AUDITORIA] Detetadas 423 linhas envolvidas em configurações duplicadas entre ficheiros: ['jmh-result-cpu-resto50.json', 'jmh-result-cpu.json', 'results-final.json', 'results-parte2.json']. Priorizando registos com métrica de CPU presente e maior número de amostras (keep='last').
+[AUDITORIA] Excluídas 42 configurações não aplicáveis (DISK_HASHING com payload != SMALL).
+[OK] Todas as configurações válidas possuem exatamente 15 medições (3 forks x 5 iterações).
+- Total de cenários válidos analisados: 70
+- Total de configurações (cenário x estratégia): 210
+- Família completa de testes pareados: 210 (70 cenários x 3 pares)
+
+2. RESULTADOS AO NÍVEL DA ITERAÇÃO (n = 15: 3 forks x 5 iterações) — ANÁLISE EXPLORATÓRIA
+   [Nota: p_holm calculado via procedimento sequencial de Holm-Bonferroni sobre os 210 testes]
+
+   A) PARALLEL vs. SEQUENTIAL:
+      - Significativamente mais rápido (p_holm < 0.05 e A12 > 0.50): 66/70
+      - Significativamente mais lento  (p_holm < 0.05 e A12 < 0.50): 3/70
+      - Sem diferença significativa    (p_holm >= 0.05):              1/70
+      - Sem correção de Holm (p_raw < 0.05):                         69/70
+
+   B) VIRTUAL vs. SEQUENTIAL:
+      - Significativamente mais rápido (p_holm < 0.05 e A12 > 0.50): 63/70
+      - Significativamente mais lento  (p_holm < 0.05 e A12 < 0.50): 6/70
+      - Sem diferença significativa    (p_holm >= 0.05):              1/70
+      - Sem correção de Holm (p_raw < 0.05):                         69/70
+
+   C) PARALLEL vs. VIRTUAL:
+      - PARALLEL significativamente mais rápido (p_holm < 0.05, A12 > 0.50): 45/70
+      - VIRTUAL significativamente mais rápido  (p_holm < 0.05, A12 < 0.50): 0/70
+      - Sem diferença significativa           (p_holm >= 0.05):            25/70
+      - Sem correção de Holm (p_raw < 0.05, PARALLEL mais rápido):         50/70
+
+3. RESULTADOS AO NÍVEL DO FORK (n = 3 medianas por fork) — UNIDADE EXPERIMENTAL INDEPENDENTE
+   - Menor p-value bruto possível para n1=n2=3 no Mann-Whitney U bilateral: 0.1000
+   - Testes significativos a alpha = 0.05 ao nível do fork: 0/210
+   - Cenários PARALLEL vs VIRTUAL com dominância total entre forks (A12_fork == 1.00): 46/70
+   - Cenários PARALLEL vs VIRTUAL com dominância total de VIRTUAL (A12_fork == 0.00): 2/70
+
+4. CRITÉRIO DESCRITIVO DE INTERVALOS DE CONFIANÇA DO JMH (99.9%) — PARALLEL vs. VIRTUAL
+   - Intervalos disjuntos (separação visual clara): 36/70
+   - Intervalos sobrepostos (inconclusivo; NÃO prova equivalência): 34/70

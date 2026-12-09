@@ -1,0 +1,15 @@
+C:\Users\marco\OneDrive\Área de Trabalho\FCUL\Mestrado\PPC\parallel-benchmark\src\main\java\benchmark\BenchmarkRunner.java
+C:\Users\marco\OneDrive\Área de Trabalho\FCUL\Mestrado\PPC\parallel-benchmark\src\main\java\benchmark\config\BenchmarkConfig.java
+C:\Users\marco\OneDrive\Área de Trabalho\FCUL\Mestrado\PPC\parallel-benchmark\src\main\java\benchmark\ConfigTest.java
+C:\Users\marco\OneDrive\Área de Trabalho\FCUL\Mestrado\PPC\parallel-benchmark\src\main\java\benchmark\CpuUsageProfiler.java
+C:\Users\marco\OneDrive\Área de Trabalho\FCUL\Mestrado\PPC\parallel-benchmark\src\main\java\benchmark\dataset\DatasetLoader.java
+C:\Users\marco\OneDrive\Área de Trabalho\FCUL\Mestrado\PPC\parallel-benchmark\src\main\java\benchmark\dataset\DatasetPartitioner.java
+C:\Users\marco\OneDrive\Área de Trabalho\FCUL\Mestrado\PPC\parallel-benchmark\src\main\java\benchmark\execution\ExecutionStrategy.java
+C:\Users\marco\OneDrive\Área de Trabalho\FCUL\Mestrado\PPC\parallel-benchmark\src\main\java\benchmark\execution\ParallelStreamStrategy.java
+C:\Users\marco\OneDrive\Área de Trabalho\FCUL\Mestrado\PPC\parallel-benchmark\src\main\java\benchmark\execution\SequentialStrategy.java
+C:\Users\marco\OneDrive\Área de Trabalho\FCUL\Mestrado\PPC\parallel-benchmark\src\main\java\benchmark\execution\VirtualThreadStrategy.java
+C:\Users\marco\OneDrive\Área de Trabalho\FCUL\Mestrado\PPC\parallel-benchmark\src\main\java\benchmark\workload\DiskHashingTask.java
+C:\Users\marco\OneDrive\Área de Trabalho\FCUL\Mestrado\PPC\parallel-benchmark\src\main\java\benchmark\workload\HashingTask.java
+C:\Users\marco\OneDrive\Área de Trabalho\FCUL\Mestrado\PPC\parallel-benchmark\src\main\java\benchmark\workload\JsonParsingTask.java
+C:\Users\marco\OneDrive\Área de Trabalho\FCUL\Mestrado\PPC\parallel-benchmark\src\main\java\benchmark\workload\TextProcessingTask.java
+C:\Users\marco\OneDrive\Área de Trabalho\FCUL\Mestrado\PPC\parallel-benchmark\src\main\java\benchmark\workload\Workload.java

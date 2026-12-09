@@ -1,0 +1,25 @@
+
+benchmark:
+  java-versions:
+    - 21
+    - 25
+
+  item-counts:
+    - 100
+    - 1000
+    - 10000
+    - 100000
+
+  workloads:
+    - HASHING
+    - JSON
+    - TEXT
+
+  strategies:
+    - SEQUENTIAL
+    - PARALLEL
+    - VIRTUAL
+
+  warmup-iterations: 3
+  measurement-iterations: 5
+  forks: 2

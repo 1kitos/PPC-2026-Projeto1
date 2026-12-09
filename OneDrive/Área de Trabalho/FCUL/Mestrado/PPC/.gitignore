@@ -1,0 +1,15 @@
+
+github_events.zip
+github_events.json
+.metadata/
+
+**/gharchive.json
+**/github_events.json
+**/github_events.zip
+**/.metadata/
+
+**/gharchive.json
+**/github_events.json
+**/github_events.zip
+**/nul
+**/.metadata/

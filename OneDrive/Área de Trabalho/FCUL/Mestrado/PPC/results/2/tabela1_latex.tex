@@ -1,0 +1,39 @@
+\begin{table*}[t]
+\centering
+\caption{Speedup over \texttt{SEQUENTIAL} and pairwise Mann--Whitney $U$ ($p$-value) / Vargha--Delaney $\hat{A}_{12}$ effect sizes across representative input sizes ($N \in \{10, 500, 5000\}$). In \texttt{Virt vs.\ Par}, $\hat{A}_{12} > 0.50$ indicates \texttt{VIRTUAL} is faster than \texttt{PARALLEL}, while $p > 0.05$ indicates statistical equivalence.}
+\label{tab:results_summary}
+\small
+\begin{tabular}{llrrrrrrr}
+\toprule
+\textbf{Workload (Payload)} & \textbf{$N$} & \textbf{Seq (ms)} & \textbf{Spd\textsubscript{P}} & \textbf{$p$ / $\hat{A}_{12}$ (Par vs.\ Seq)} & \textbf{Spd\textsubscript{V}} & \textbf{$p$ / $\hat{A}_{12}$ (Virt vs.\ Seq)} & \textbf{$p$ / $\hat{A}_{12}$ (Virt vs.\ Par)} \\
+\midrule
+\texttt{HASHING} (SMALL) & 10 & 0.0042 & 0.37$\times$ & $<0.001$ / 0.00 & 0.27$\times$ & $<0.001$ / 0.00 & $<0.001$ / 0.00 \\
+ & 500 & 0.2257 & 2.88$\times$ & $<0.001$ / 1.00 & 1.80$\times$ & $<0.001$ / 1.00 & $<0.001$ / 0.00 \\
+ & 5000 & 2.32 & 4.43$\times$ & $<0.001$ / 1.00 & 2.07$\times$ & $<0.001$ / 1.00 & $<0.001$ / 0.00 \\
+\midrule
+\texttt{HASHING} (LARGE) & 10 & 0.1076 & 1.74$\times$ & $<0.001$ / 1.00 & 1.70$\times$ & $<0.001$ / 1.00 & $0.016$ / 0.24 \\
+ & 500 & 9.90 & 4.48$\times$ & $<0.001$ / 1.00 & 4.52$\times$ & $<0.001$ / 1.00 & $0.300$ / 0.61 \\
+ & 5000 & 102.37 & 4.27$\times$ & $<0.001$ / 1.00 & 4.26$\times$ & $<0.001$ / 1.00 & $0.709$ / 0.46 \\
+\midrule
+\texttt{JSON} (SMALL) & 10 & 0.0116 & 0.53$\times$ & $<0.001$ / 0.00 & 0.42$\times$ & $<0.001$ / 0.00 & $<0.001$ / 0.00 \\
+ & 500 & 0.5986 & 2.91$\times$ & $<0.001$ / 1.00 & 1.45$\times$ & $<0.001$ / 1.00 & $<0.001$ / 0.00 \\
+ & 5000 & 6.51 & 3.53$\times$ & $<0.001$ / 1.00 & 1.53$\times$ & $<0.001$ / 1.00 & $<0.001$ / 0.00 \\
+\midrule
+\texttt{JSON} (LARGE) & 10 & 0.2683 & 2.50$\times$ & $<0.001$ / 1.00 & 1.94$\times$ & $<0.001$ / 1.00 & $<0.001$ / 0.00 \\
+ & 500 & 17.84 & 4.03$\times$ & $<0.001$ / 1.00 & 3.61$\times$ & $<0.001$ / 1.00 & $<0.001$ / 0.01 \\
+ & 5000 & 194.34 & 4.04$\times$ & $<0.001$ / 1.00 & 3.57$\times$ & $<0.001$ / 1.00 & $<0.001$ / 0.05 \\
+\midrule
+\texttt{TEXT} (SMALL) & 10 & 0.0509 & 1.25$\times$ & $<0.001$ / 1.00 & 1.07$\times$ & $0.008$ / 0.79 & $<0.001$ / 0.02 \\
+ & 500 & 3.38 & 4.13$\times$ & $<0.001$ / 1.00 & 4.06$\times$ & $<0.001$ / 1.00 & $0.199$ / 0.36 \\
+ & 5000 & 34.26 & 3.77$\times$ & $<0.001$ / 1.00 & 3.76$\times$ & $<0.001$ / 1.00 & $0.245$ / 0.37 \\
+\midrule
+\texttt{TEXT} (LARGE) & 10 & 1.95 & 3.32$\times$ & $<0.001$ / 1.00 & 3.02$\times$ & $<0.001$ / 1.00 & $0.002$ / 0.16 \\
+ & 500 & 137.36 & 4.42$\times$ & $<0.001$ / 1.00 & 4.60$\times$ & $<0.001$ / 1.00 & $0.038$ / 0.72 \\
+ & 5000 & 1437.93 & 4.13$\times$ & $<0.001$ / 1.00 & 4.40$\times$ & $<0.001$ / 1.00 & $0.013$ / 0.77 \\
+\midrule
+\texttt{DISK\_HASHING} (Disk) & 10 & 1.55 & 2.89$\times$ & $<0.001$ / 1.00 & 3.28$\times$ & $<0.001$ / 1.00 & $<0.001$ / 1.00 \\
+ & 500 & 102.49 & 4.85$\times$ & $<0.001$ / 1.00 & 4.17$\times$ & $<0.001$ / 1.00 & $<0.001$ / 0.10 \\
+ & 5000 & 850.99 & 4.11$\times$ & $<0.001$ / 1.00 & 3.89$\times$ & $<0.001$ / 1.00 & $0.384$ / 0.40 \\
+\bottomrule
+\end{tabular}
+\end{table*}
